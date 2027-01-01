@@ -79,11 +79,11 @@ Windows Registry Editor Version 5.00
 + **音乐播放器**，如 Coriander
 + **PDF文档查看与处理**，如 PDF24
 + **图片查看器**，如 ImageGlass, FastStone Image Viewer
-+ **文件查找**，如 Everything, Anytxt Searcher, Listaty
++ **文件查找**，如 Everything, Anytxt Searcher, Listary
 + **文件格式转换**，如 File Converter
 + **邮件客户端**，如 Thunderbird
 + **局域网文件传输**，如 LocalSend
-+ **压缩**，如 Bandizip，7zip, WinRAR
++ **压缩**，如 Bandizip, 7-Zip, WinRAR
 + **办公套件**，如 Microsoft Office, WPS Office
 + **截图、贴图**，如 PixPin, Snipaste
 + **录屏**，如 PixPin, OBS Studio
@@ -128,7 +128,7 @@ Windows Registry Editor Version 5.00
 
 #### (3)从微软商店安装
 
-> 安装之前记得去存储设置（`ms-settings：storagesense`）中的`保存新内容的地方`改微软商店应用安装位置
+> 安装之前记得去存储设置（`ms-settings:storagesense`）中的`保存新内容的地方`改微软商店应用安装位置
 
 ### （二）浏览器扩展安装
 
